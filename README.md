@@ -1,3 +1,4 @@
+
 # ShopEase - Full-Stack E-Commerce Application
 
 
@@ -216,4 +217,8 @@ The backend package does not currently have an automated test suite configured.
 ## Implementation note
 
 The customer product catalogue is intentionally card-based. The admin dashboard contains a native HTML inventory table. Although TanStack React Table is installed as a client dependency, it is not currently used by these views.
+
+=======
+# ShopEase
+A full-stack e-commerce application built with the PERN stack (PostgreSQL, Express.js, React.js, and Node.js), featuring JWT authentication, role-based authorization, product management, shopping cart, and order processing.
 
