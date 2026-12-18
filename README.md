@@ -37,9 +37,7 @@ server/
   routes/             Express API routes
   app.js              Express application and startup
 README.md             Project setup and usage
-ShopEase_Project_Documentation.docx
-                      Project explanation, page screenshots, and source appendix
-```
+
 
 ## Features
 
